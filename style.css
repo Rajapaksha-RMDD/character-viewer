@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ffcc70, #ff8177);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Main Card */
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    width: 650px;              /* Wider card */
+    box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+    transition: 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+}
+
+/* Title */
+h1 {
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* Dropdown */
+select {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    border-radius: 10px;
+    border: 2px solid #ff8177;
+    outline: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+select:hover {
+    border-color: #ffcc70;
+}
+
+/* Image Box */
+.image-box {
+    margin-top: 30px;
+}
+
+/* Expanded Image */
+img {
+    width: 100%;
+    height: 450px;           /* Large expanded image */
+    object-fit: contain;     /* Shows full image */
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+    transition: transform 0.4s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
